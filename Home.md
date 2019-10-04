@@ -1,3 +1,1 @@
-Misc Problems: 
-
-1-Strings 
+Welcome to JustCTF_wiki
